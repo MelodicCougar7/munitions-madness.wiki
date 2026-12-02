@@ -38,6 +38,8 @@
 | `life`, `bullet_amount`, `tracer_count_interval` | Will override corresponding value in gun data depending on loaded ammo |
 | `damage`, all key/value pairs within `extra_damage` | Can be positive or negative and will have that affect on the gun data, allowing for more nuanced balancing and for the main balancing to remain gun, not ammo, specific |
 
+It is worth noting that I am currently using the `BulletData` serializer for the bullet object. This may change later as I determine that I need to make more changes.
+
 For further information, please open an issue or reach out to me directly.
 
 TODO: link out to an example ammo pack that gives an example of how to properly implement a new ammo type.
