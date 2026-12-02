@@ -1,0 +1,1 @@
+This wiki will document the process of creating an ammo pack and using it. It will also explain, in detail, how this mod works for content pack authors so that they will be able to use it. If you are confused on certain issues or notice a unfilled stub, please open an issue and let me know to fix it.
